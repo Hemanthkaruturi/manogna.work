@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="design_doc_mode" content="canvas">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+@keyframes blink { 0%,49%{opacity:1} 50%,100%{opacity:0} }
+</style>
+</helmet>
+
+<!-- ===== Page title ===== -->
+<div style="position:absolute; left:80px; top:40px; font-family:'Hanken Grotesk',sans-serif;">
+  <div style="font-size:28px; font-weight:800; color:#1B1A19; letter-spacing:-0.02em;">Hero / style directions</div>
+  <div style="font-size:15px; color:#6B6560; margin-top:6px;">Three takes on the Oracle Redwood theme. Pick one (or mix) and I'll build the full single-page site.</div>
+</div>
+
+<!-- ============================================================ -->
+<!-- VARIANT A — Redwood Enterprise (by-the-book Oracle) -->
+<!-- ============================================================ -->
+<div style="position:absolute; left:80px; top:140px; width:880px; font-family:'Hanken Grotesk',sans-serif;">
+  <div data-drags-parent="1" style="position:absolute; top:-26px; font-size:12px; font-weight:600; color:#6B6560; letter-spacing:0.04em;">A · REDWOOD ENTERPRISE — clean, by-the-book Oracle</div>
+  <div style="background:#FBF9F8; border-radius:4px; box-shadow:0 1px 3px rgba(0,0,0,.10); overflow:hidden; border:1px solid #ECE7E2;">
+    <!-- nav -->
+    <div style="display:flex; align-items:center; justify-content:space-between; padding:18px 28px; border-bottom:1px solid #ECE7E2;">
+      <div style="display:flex; align-items:center; gap:10px;">
+        <div style="width:26px; height:26px; border-radius:50%; background:#C74634; display:flex; align-items:center; justify-content:center; color:#fff; font-weight:800; font-size:13px;">M</div>
+        <span style="font-weight:700; font-size:15px; color:#1B1A19;">Manogna Makineni</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:22px; font-size:13px; color:#5B5651; font-weight:500;">
+        <span>AI Agents</span><span>Experience</span><span>Skills</span><span>Content</span>
+        <span style="background:#C74634; color:#fff; padding:8px 14px; border-radius:4px; font-weight:600;">Resume</span>
+      </div>
+    </div>
+    <!-- hero body -->
+    <div style="display:grid; grid-template-columns:1fr 280px; gap:32px; padding:44px 28px 30px;">
+      <div>
+        <div style="display:inline-block; font-size:12px; font-weight:700; color:#C74634; letter-spacing:0.08em; background:#F6E9E6; padding:6px 12px; border-radius:100px;">ORACLE FUSION TECHNICAL CONSULTANT</div>
+        <h1 style="font-size:42px; line-height:1.05; font-weight:800; color:#1B1A19; letter-spacing:-0.03em; margin:18px 0 0;">Building intelligent<br>Oracle Fusion agents</h1>
+        <p style="font-size:15px; line-height:1.55; color:#5B5651; margin:16px 0 0; max-width:420px;">4+ years delivering end-to-end implementations across CX, Manufacturing, Procurement & Order Management — now building production AI Agents on Oracle AI Agent Studio.</p>
+        <div style="display:flex; gap:12px; margin-top:24px;">
+          <span style="background:#C74634; color:#fff; padding:12px 20px; border-radius:4px; font-weight:600; font-size:14px;">Explore AI Agent work →</span>
+          <span style="border:1px solid #D6CFC8; color:#1B1A19; padding:12px 20px; border-radius:4px; font-weight:600; font-size:14px;">Download résumé</span>
+        </div>
+      </div>
+      <div style="display:flex; flex-direction:column; align-items:center; gap:0;">
+        <div style="position:relative;">
+          <img src="uploads/profile.png" alt="Manogna" style="width:200px; height:200px; border-radius:50%; object-fit:cover; border:4px solid #fff; box-shadow:0 8px 24px rgba(0,0,0,.12);">
+          <div style="position:absolute; bottom:6px; right:-6px; background:#fff; border:1px solid #ECE7E2; border-radius:100px; padding:6px 12px; font-size:11px; font-weight:700; color:#C74634; box-shadow:0 4px 12px rgba(0,0,0,.08);">★ Certified</div>
+        </div>
+      </div>
+    </div>
+    <!-- metric strip -->
+    <div style="display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid #ECE7E2; background:#fff;">
+      <div style="padding:18px 24px; border-right:1px solid #ECE7E2;"><div style="font-size:26px; font-weight:800; color:#1B1A19;">4+</div><div style="font-size:12px; color:#6B6560;">Years experience</div></div>
+      <div style="padding:18px 24px; border-right:1px solid #ECE7E2;"><div style="font-size:26px; font-weight:800; color:#C74634;">4</div><div style="font-size:12px; color:#6B6560;">Oracle certs</div></div>
+      <div style="padding:18px 24px; border-right:1px solid #ECE7E2;"><div style="font-size:26px; font-weight:800; color:#1B1A19;">13</div><div style="font-size:12px; color:#6B6560;">EVM metrics automated</div></div>
+      <div style="padding:18px 24px;"><div style="font-size:26px; font-weight:800; color:#1B1A19;">20K+</div><div style="font-size:12px; color:#6B6560;">Students trained</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- VARIANT B — AI Agent Spotlight (dark, bold, techy) -->
+<!-- ============================================================ -->
+<div style="position:absolute; left:1040px; top:140px; width:880px; font-family:'Hanken Grotesk',sans-serif;">
+  <div data-drags-parent="1" style="position:absolute; top:-26px; font-size:12px; font-weight:600; color:#6B6560; letter-spacing:0.04em;">B · AI AGENT SPOTLIGHT — dark, bold, leans into the AI trend</div>
+  <div style="background:#1B1715; border-radius:4px; box-shadow:0 1px 3px rgba(0,0,0,.10); overflow:hidden; position:relative;">
+    <div style="position:absolute; top:-120px; right:-80px; width:360px; height:360px; background:radial-gradient(circle, rgba(199,70,52,.45), transparent 70%); pointer-events:none;"></div>
+    <!-- nav -->
+    <div style="display:flex; align-items:center; justify-content:space-between; padding:18px 28px; position:relative;">
+      <div style="display:flex; align-items:center; gap:10px;">
+        <div style="width:26px; height:26px; border-radius:50%; background:#C74634; display:flex; align-items:center; justify-content:center; color:#fff; font-weight:800; font-size:13px;">M</div>
+        <span style="font-weight:700; font-size:15px; color:#fff;">Manogna Makineni</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:22px; font-size:13px; color:#B8B0AA; font-weight:500;">
+        <span>AI Agents</span><span>Experience</span><span>Content</span>
+        <span style="border:1px solid #4A423E; color:#fff; padding:8px 14px; border-radius:4px; font-weight:600;">Resume</span>
+      </div>
+    </div>
+    <!-- hero body -->
+    <div style="display:grid; grid-template-columns:1fr 330px; gap:28px; padding:36px 28px 34px; position:relative;">
+      <div>
+        <div style="display:flex; align-items:center; gap:10px; font-size:11px; font-weight:700; color:#F0A99B; letter-spacing:0.08em;">
+          <span style="width:7px; height:7px; border-radius:50%; background:#3DD68C; box-shadow:0 0 8px #3DD68C;"></span>
+          ORACLE AI AGENT STUDIO · CERTIFIED DEVELOPER
+        </div>
+        <h1 style="font-size:40px; line-height:1.06; font-weight:800; color:#fff; letter-spacing:-0.03em; margin:16px 0 0;">I build <span style="color:#E8745F;">AI Agents</span> that run on Oracle Fusion.</h1>
+        <p style="font-size:14px; line-height:1.55; color:#B8B0AA; margin:14px 0 0; max-width:380px;">From an end-to-end Earned Value Management agent to enterprise CX conversions — production-grade, certified, recruiter-ready.</p>
+        <div style="display:flex; align-items:center; gap:16px; margin-top:24px;">
+          <img src="uploads/profile.png" alt="Manogna" style="width:54px; height:54px; border-radius:50%; object-fit:cover; border:2px solid #C74634;">
+          <span style="background:#C74634; color:#fff; padding:12px 20px; border-radius:4px; font-weight:600; font-size:14px;">See the EVM agent demo →</span>
+        </div>
+      </div>
+      <!-- chat motif -->
+      <div style="background:#262220; border:1px solid #3A3431; border-radius:8px; overflow:hidden;">
+        <div style="display:flex; align-items:center; gap:6px; padding:10px 12px; border-bottom:1px solid #3A3431;">
+          <span style="width:9px; height:9px; border-radius:50%; background:#E8745F;"></span>
+          <span style="width:9px; height:9px; border-radius:50%; background:#3A3431;"></span>
+          <span style="width:9px; height:9px; border-radius:50%; background:#3A3431;"></span>
+          <span style="margin-left:6px; font-size:11px; color:#8A827C;">MM_PROJECT · EVM Agent</span>
+        </div>
+        <div style="padding:14px; display:flex; flex-direction:column; gap:10px;">
+          <div style="align-self:flex-end; background:#C74634; color:#fff; font-size:12px; padding:8px 12px; border-radius:10px 10px 2px 10px; max-width:80%;">What's the status of project Apollo?</div>
+          <div style="align-self:flex-start; background:#322D2A; color:#E6E0DB; font-size:12px; padding:8px 12px; border-radius:10px 10px 10px 2px; max-width:88%;">
+            <div style="font-weight:700; color:#F0A99B; margin-bottom:4px;">⬤ WATCH</div>
+            SPI 0.92 · CPI 0.97<br>Schedule slip: ~2 weeks<br><span style="color:#9C938D;">EAC trending +4% over BAC</span>
+          </div>
+          <div style="align-self:flex-start; color:#6F6862; font-size:11px;">computing 13 EVM metrics<span style="animation:blink 1s steps(1) infinite;">▋</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================ -->
+<!-- VARIANT C — Editorial Split (modern, warm, personality) -->
+<!-- ============================================================ -->
+<div style="position:absolute; left:2000px; top:140px; width:880px; font-family:'Hanken Grotesk',sans-serif;">
+  <div data-drags-parent="1" style="position:absolute; top:-26px; font-size:12px; font-weight:600; color:#6B6560; letter-spacing:0.04em;">C · EDITORIAL SPLIT — oversized type, warm, hint of creator side</div>
+  <div style="background:#F4EFE9; border-radius:4px; box-shadow:0 1px 3px rgba(0,0,0,.10); overflow:hidden; position:relative;">
+    <!-- top tag row -->
+    <div style="display:flex; align-items:center; justify-content:space-between; padding:18px 28px; font-size:12px; color:#6B6560; font-weight:600;">
+      <span style="letter-spacing:0.06em;">MANOGNA MAKINENI</span>
+      <span style="letter-spacing:0.06em;">HYDERABAD · ORACLE FUSION</span>
+    </div>
+    <div style="display:grid; grid-template-columns:1fr 300px; gap:0; align-items:end;">
+      <div style="padding:14px 28px 36px;">
+        <h1 style="font-size:62px; line-height:0.92; font-weight:800; color:#1B1A19; letter-spacing:-0.04em; margin:0;">Oracle<br>Fusion<br><span style="color:#C74634;">+ AI Agents</span></h1>
+        <p style="font-size:15px; line-height:1.5; color:#5B5651; margin:22px 0 0; max-width:340px;">Technical consultant by day, <span style="font-weight:700; color:#1B1A19;">“manogna thoughts”</span> creator & trainer by passion. I turn complex Fusion workflows into intelligent, certified agents.</p>
+        <div style="display:flex; gap:10px; margin-top:22px; flex-wrap:wrap;">
+          <span style="background:#1B1A19; color:#fff; padding:11px 18px; border-radius:100px; font-weight:600; font-size:13px;">View work</span>
+          <span style="border:1px solid #C9C0B8; color:#1B1A19; padding:11px 18px; border-radius:100px; font-weight:600; font-size:13px;">▶ YouTube</span>
+          <span style="border:1px solid #C9C0B8; color:#1B1A19; padding:11px 18px; border-radius:100px; font-weight:600; font-size:13px;">Résumé</span>
+        </div>
+      </div>
+      <div style="position:relative; align-self:stretch;">
+        <div style="position:absolute; inset:0; background:#C74634;"></div>
+        <img src="uploads/profile.png" alt="Manogna" style="position:relative; width:100%; height:100%; object-fit:cover; mix-blend-mode:luminosity; opacity:.95;">
+        <div style="position:absolute; left:-26px; bottom:28px; background:#fff; box-shadow:0 8px 24px rgba(0,0,0,.14); border-radius:6px; padding:14px 16px;">
+          <div style="font-size:24px; font-weight:800; color:#C74634;">4 certs</div>
+          <div style="font-size:11px; color:#6B6560;">AI Agent Studio · OCI GenAI</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</x-dc>
+</body>
+</html>
