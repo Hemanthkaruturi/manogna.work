@@ -34,7 +34,7 @@ jobs:
         # Publish only the site itself — not the design bundle (project/) or chat transcripts (chats/)
         run: |
           mkdir -p _site
-          cp index.html .nojekyll _site/
+          cp index.html .nojekyll CNAME _site/
           cp -r css js assets _site/
 
       - name: Upload artifact
