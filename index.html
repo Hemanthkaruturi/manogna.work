@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manogna Makineni · Oracle Fusion Technical Consultant</title>
+  <meta name="description" content="Manogna Makineni — Oracle Fusion Technical Consultant. 4+ years of end-to-end Oracle Fusion implementations, now building production AI Agents with Oracle AI Agent Studio.">
+  <meta name="author" content="Manogna Makineni">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Manogna Makineni · Oracle Fusion Technical Consultant">
+  <meta property="og:description" content="Building intelligent AI Agents on Oracle Fusion. 4+ years of Oracle Fusion delivery, Oracle-certified, AI-focused.">
+  <meta property="og:image" content="assets/profile.png">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23C74634'/%3E%3Ctext x='16' y='22' font-family='Arial,sans-serif' font-size='18' font-weight='bold' fill='white' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="root">
+
+  <!-- ================= NAV ================= -->
+  <div class="nav">
+    <div class="nav-inner">
+      <a href="#top" class="nav-brand">
+        <div class="nav-logo">M</div>
+        <span class="nav-name">Manogna Makineni</span>
+      </a>
+      <div class="navlinks">
+        <a href="#ai">AI Agents</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#certs">Certifications</a>
+        <a href="#content">Content</a>
+        <a href="assets/resume.pdf" download="Manogna Makineni - Resume.pdf" class="btn-resume">Résumé ↓</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= HERO ================= -->
+  <div id="top" class="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-badges">
+          <span class="badge-role">ORACLE FUSION TECHNICAL CONSULTANT</span>
+          <span class="badge-open">
+            <span class="badge-open-dot"></span>Open to opportunities
+          </span>
+        </div>
+        <h1 class="hero-h1">Building intelligent <span class="accent">AI Agents</span> on Oracle Fusion.</h1>
+        <p class="hero-sub">4+ years of end-to-end Oracle Fusion implementations across CX Service, Manufacturing, Procurement &amp; Order Management — now designing production AI Agents with Oracle AI Agent Studio.</p>
+        <div class="hero-cta">
+          <a href="#ai" class="btn-primary">Try my EVM AI Agent →</a>
+          <a href="#experience" class="btn-secondary">See experience</a>
+        </div>
+      </div>
+      <div class="hero-photo-wrap">
+        <div class="hero-photo">
+          <div class="hero-photo-ring"></div>
+          <img src="assets/profile.png" alt="Manogna Makineni" class="hero-img">
+          <div class="hero-photo-tag">★ Oracle Certified</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= METRICS ================= -->
+  <div id="metrics-anchor" class="metrics">
+    <div class="metric-grid" id="metric-grid"><!-- rendered by JS --></div>
+  </div>
+
+  <!-- ================= AI AGENT SHOWCASE ================= -->
+  <div id="ai" class="section">
+    <div class="section-eyebrow">
+      <span class="eyebrow-label">FEATURED · AI AGENT</span>
+      <span class="eyebrow-line"></span>
+    </div>
+    <h2 class="sec-h2">The EVM AI Agent — <span class="accent">MM_PROJECT</span></h2>
+    <p class="section-lead">An end-to-end Earned Value Management agent built in Oracle AI Agent Studio. It pulls baseline cost from BIP REST and live progress from Oracle Fusion Project Management REST, then computes 13 EVM metrics and returns an executive-ready answer. Ask it something:</p>
+
+    <div class="ai-grid">
+      <!-- chat -->
+      <div class="chat-card">
+        <div class="chat-header">
+          <div class="chat-avatar">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="12" rx="3"></rect><path d="M12 8V4"></path><circle cx="12" cy="3" r="1.4" fill="#fff"></circle><circle cx="8.5" cy="14" r="1.3" fill="#fff" stroke="none"></circle><circle cx="15.5" cy="14" r="1.3" fill="#fff" stroke="none"></circle></svg>
+          </div>
+          <div class="chat-title">
+            <div class="chat-title-name">MM_PROJECT · EVM Worker Agent</div>
+            <div class="chat-title-status"><span class="chat-status-dot"></span>Online</div>
+          </div>
+          <span class="chat-studio">Oracle AI Agent Studio</span>
+        </div>
+        <div class="chat-messages" id="chat-messages"><!-- rendered by JS --></div>
+        <div class="chat-chips" id="chat-chips"><!-- rendered by JS --></div>
+      </div>
+
+      <!-- agent architecture / detail -->
+      <div class="ai-detail">
+        <div class="arch-card">
+          <div class="arch-title">HOW THE AGENT IS BUILT</div>
+          <div id="architecture"><!-- rendered by JS --></div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-glow"></div>
+          <div class="highlight-label">ENGINEERING HIGHLIGHTS</div>
+          <div class="highlight-body">BIP REST used as the authoritative source for <span class="hl">baseline_plan_cost_pc</span> (not exposed via standard Fusion REST) · <span class="hl">MAX ProgressAsOfDate</span> logic for multiple progress records · inclusive +1 day rule for PV · ISO timestamps stripped before date arithmetic.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= EXPERIENCE TIMELINE ================= -->
+  <div id="experience" class="section">
+    <div class="section-eyebrow">
+      <span class="eyebrow-label">EXPERIENCE</span>
+      <span class="eyebrow-line"></span>
+    </div>
+    <h2 class="sec-h2 mb-26">From data conversions to AI agents</h2>
+    <div class="timeline" id="timeline"><!-- rendered by JS --></div>
+  </div>
+
+  <!-- ================= SKILLS EXPLORER ================= -->
+  <div id="skills" class="section">
+    <div class="section-eyebrow">
+      <span class="eyebrow-label">SKILLS</span>
+      <span class="eyebrow-line"></span>
+    </div>
+    <h2 class="sec-h2 mb-6">Technical toolkit</h2>
+    <p class="skills-lead">Filter by area to see what I work with.</p>
+    <div class="skill-filters" id="skill-filters"><!-- rendered by JS --></div>
+    <div class="skill-grid" id="skill-grid"><!-- rendered by JS --></div>
+  </div>
+
+  <!-- ================= CERTIFICATIONS ================= -->
+  <div id="certs" class="section">
+    <div class="section-eyebrow">
+      <span class="eyebrow-label">CERTIFICATIONS</span>
+      <span class="eyebrow-line"></span>
+    </div>
+    <h2 class="sec-h2 mb-26">Oracle-certified, AI-focused</h2>
+    <div class="cert-grid" id="cert-grid"><!-- rendered by JS --></div>
+  </div>
+
+  <!-- ================= CONTENT CREATOR ================= -->
+  <div id="content" class="section">
+    <div class="creator-card">
+      <div class="creator-glow"></div>
+      <div class="creator-inner">
+        <div class="section-eyebrow">
+          <span class="eyebrow-label creator-eyebrow">BEYOND THE 9–5</span>
+        </div>
+        <h2 class="creator-h2">“manogna thoughts” — teaching what I learn</h2>
+        <p class="creator-lead">Beyond consulting, I share Oracle, AI and career learnings with a wider community — and I've trained <b>20,000+ students nationwide</b> on Python and Computer Vision.</p>
+
+        <div class="video-grid">
+          <a href="https://youtu.be/5SwQumQcjJs" target="_blank" rel="noopener noreferrer" class="video-card">
+            <div class="video-thumb">
+              <img src="https://i.ytimg.com/vi/5SwQumQcjJs/hqdefault.jpg" alt="Sales order FBDI scenario Explanation with Real time Example" loading="lazy">
+              <div class="video-play">
+                <div class="video-play-btn">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="#C74634"><path d="M8 5v14l11-7z"></path></svg>
+                </div>
+              </div>
+            </div>
+            <div class="video-meta">
+              <div class="video-title">Sales order FBDI scenario Explanation with Real time Example</div>
+              <div class="video-watch">▶ Watch on YouTube</div>
+            </div>
+          </a>
+          <a href="https://youtu.be/d2JsVmkZ_Eg" target="_blank" rel="noopener noreferrer" class="video-card">
+            <div class="video-thumb">
+              <img src="https://i.ytimg.com/vi/d2JsVmkZ_Eg/hqdefault.jpg" alt="Sales order Generic Explanation" loading="lazy">
+              <div class="video-play">
+                <div class="video-play-btn">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="#C74634"><path d="M8 5v14l11-7z"></path></svg>
+                </div>
+              </div>
+            </div>
+            <div class="video-meta">
+              <div class="video-title">Sales order Generic Explanation</div>
+              <div class="video-watch">▶ Watch on YouTube</div>
+            </div>
+          </a>
+          <a href="https://youtube.com/@manognaathoughts369" target="_blank" rel="noopener noreferrer" class="channel-card">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="#fff"><path d="M23 7.5c-.3-1.1-1.1-1.9-2.2-2.2C18.9 4.8 12 4.8 12 4.8s-6.9 0-8.8.5C2.1 5.6 1.3 6.4 1 7.5.5 9.4.5 12 .5 12s0 2.6.5 4.5c.3 1.1 1.1 1.9 2.2 2.2 1.9.5 8.8.5 8.8.5s6.9 0 8.8-.5c1.1-.3 1.9-1.1 2.2-2.2.5-1.9.5-4.5.5-4.5s0-2.6-.5-4.5zM9.8 15.3V8.7l5.7 3.3-5.7 3.3z"></path></svg>
+            <div class="channel-name">manogna thoughts</div>
+            <div class="channel-sub">Explore the full channel →</div>
+          </a>
+        </div>
+
+        <div class="creator-links">
+          <a href="https://youtube.com/@manognaathoughts369" target="_blank" rel="noopener noreferrer" class="creator-yt">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M23 7.5c-.3-1.1-1.1-1.9-2.2-2.2C18.9 4.8 12 4.8 12 4.8s-6.9 0-8.8.5C2.1 5.6 1.3 6.4 1 7.5.5 9.4.5 12 .5 12s0 2.6.5 4.5c.3 1.1 1.1 1.9 2.2 2.2 1.9.5 8.8.5 8.8.5s6.9 0 8.8-.5c1.1-.3 1.9-1.1 2.2-2.2.5-1.9.5-4.5.5-4.5s0-2.6-.5-4.5zM9.8 15.3V8.7l5.7 3.3-5.7 3.3z"></path></svg>
+            Watch on YouTube
+          </a>
+          <a href="https://www.instagram.com/manognaa_thoughts" target="_blank" rel="noopener noreferrer" class="creator-ig">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1.2" fill="#fff" stroke="none"></circle></svg>
+            Instagram
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= CONTACT ================= -->
+  <div id="contact" class="section contact-section">
+    <div class="contact-grid">
+      <div>
+        <h2 class="contact-h2">Let's talk.</h2>
+        <p class="contact-lead">Open to Oracle Fusion technical, AI Agent development and PPM/EVM analytics roles. The fastest way to reach me is below.</p>
+        <a href="assets/resume.pdf" download="Manogna Makineni - Resume.pdf" class="contact-download">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"></path><path d="m7 11 5 5 5-5"></path><path d="M5 21h14"></path></svg>
+          Download résumé (PDF)
+        </a>
+      </div>
+      <div class="contact-links">
+        <a href="mailto:makinenimanogna@gmail.com" class="contact-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>
+          <div><div class="contact-link-label">EMAIL</div><div class="contact-link-val">makinenimanogna@gmail.com</div></div>
+        </a>
+        <a href="tel:+919704044699" class="contact-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8.1 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2.1z"></path></svg>
+          <div><div class="contact-link-label">PHONE</div><div class="contact-link-val">+91 97040 44699</div></div>
+        </a>
+        <a href="https://linkedin.com/in/manogna-makineni-0400311a2" target="_blank" rel="noopener noreferrer" class="contact-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="var(--accent)"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"></path></svg>
+          <div><div class="contact-link-label">LINKEDIN</div><div class="contact-link-val">in/manogna-makineni</div></div>
+        </a>
+        <a href="https://youtube.com/@manognaathoughts369" target="_blank" rel="noopener noreferrer" class="contact-link">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="var(--accent)"><path d="M23 7.5c-.3-1.1-1.1-1.9-2.2-2.2C18.9 4.8 12 4.8 12 4.8s-6.9 0-8.8.5C2.1 5.6 1.3 6.4 1 7.5.5 9.4.5 12 .5 12s0 2.6.5 4.5c.3 1.1 1.1 1.9 2.2 2.2 1.9.5 8.8.5 8.8.5s6.9 0 8.8-.5c1.1-.3 1.9-1.1 2.2-2.2.5-1.9.5-4.5.5-4.5s0-2.6-.5-4.5zM9.8 15.3V8.7l5.7 3.3-5.7 3.3z"></path></svg>
+          <div><div class="contact-link-label">YOUTUBE</div><div class="contact-link-val">manogna thoughts</div></div>
+        </a>
+      </div>
+    </div>
+    <div class="footer">© 2026 Manogna Makineni · Oracle Fusion Technical Consultant · Hyderabad, India</div>
+  </div>
+
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
